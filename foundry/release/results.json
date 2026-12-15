@@ -1,0 +1,109 @@
+{
+  "benchmark_status": "public_fixture_not_independent_replication",
+  "failed_case_ids": {
+    "declared_root": [
+      "ev-0c566a31875d",
+      "ev-220e48850703",
+      "ev-2dbf0fc7d76e",
+      "ev-78728a63df34",
+      "ev-968e899872f6",
+      "ev-a18e3915f07b",
+      "ev-c6f111ef4466",
+      "ev-d061097dc6f0"
+    ],
+    "row_majority": [
+      "ev-031070e83b3b",
+      "ev-03522e7ed451",
+      "ev-048b18c9adc4",
+      "ev-0bc6c3e84634",
+      "ev-0c566a31875d",
+      "ev-0f69d01514d3",
+      "ev-136834ae7640",
+      "ev-17b69945a17a",
+      "ev-190aeb56bd54",
+      "ev-1e5c42a87af9",
+      "ev-220e48850703",
+      "ev-24edfbe1ca53",
+      "ev-281cf0366cfb",
+      "ev-2bbef452f4bd",
+      "ev-2dbf0fc7d76e",
+      "ev-2dd55867881b",
+      "ev-31b40bb8d7c5",
+      "ev-3466b9d39a68",
+      "ev-372666ae7cae",
+      "ev-3922f04f7a5c",
+      "ev-3fea10222e93",
+      "ev-41590b061bdf",
+      "ev-4d9ad806edd8",
+      "ev-520556778c77",
+      "ev-5308d1724e6d",
+      "ev-5e34321efb55",
+      "ev-64b64c66f972",
+      "ev-66fb874bb58d",
+      "ev-7032775b9e65",
+      "ev-73b9f2039fd3",
+      "ev-78728a63df34",
+      "ev-7e2838cc8839",
+      "ev-8007d88b35cd",
+      "ev-885261d9855a",
+      "ev-8dadacce7b07",
+      "ev-93dfa153a5c0",
+      "ev-968e899872f6",
+      "ev-99922e866f31",
+      "ev-9c47ae0f5ccd",
+      "ev-a18e3915f07b",
+      "ev-a3567a4ec4a1",
+      "ev-b20382b9958f",
+      "ev-b69f6969e8cd",
+      "ev-be54e42b2fac",
+      "ev-c2df8146efd7",
+      "ev-c3d095b1a4a3",
+      "ev-c6f111ef4466",
+      "ev-c80db11d3c9e",
+      "ev-d061097dc6f0",
+      "ev-d2efa7b1c620",
+      "ev-de04463edf82",
+      "ev-e35eee05f0df",
+      "ev-e4ddc601a2c1",
+      "ev-eb806e150f48",
+      "ev-f0aae6e2963d",
+      "ev-f6a26760fbe3"
+    ]
+  },
+  "failures_by_family": {
+    "declared_root": {
+      "hidden_shared": 8
+    },
+    "row_majority": {
+      "cycle": 8,
+      "duplicate_root": 8,
+      "hidden_shared": 8,
+      "id_collision": 8,
+      "lineage_mismatch": 8,
+      "same_root_conflict": 8,
+      "unknown_root": 8
+    }
+  },
+  "generator_seed": 42,
+  "generator_version": "0.1.0",
+  "methods": {
+    "declared_root": {
+      "accepted": 24,
+      "correct": 72,
+      "false_accept": 8,
+      "total": 80,
+      "valid_accepted": 16,
+      "valid_total": 16
+    },
+    "row_majority": {
+      "accepted": 72,
+      "correct": 24,
+      "false_accept": 56,
+      "total": 80,
+      "valid_accepted": 16,
+      "valid_total": 16
+    }
+  },
+  "note": "The hidden_shared failures are expected: reported ancestry is not validated independence.",
+  "schema_version": 1
+}

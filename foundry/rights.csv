@@ -1,0 +1,31 @@
+path,asset_type,origin,proposed_license,owner,redistribution,reviewer,approval_date,notes
+.github/workflows/ci.yml,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+.gitignore,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+CITATION.cff,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+DATA_LICENSE.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+LICENSE,standard_license_text,Apache-2.0 standardized text,Apache-2.0,standard_license_text,permitted,,,Standard Apache License 2.0 full text.
+NOTICE,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+README.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+SECURITY.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+data/README.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+data/generate.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+data/observed.jsonl,new_synthetic_data,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+data/oracle.jsonl,new_synthetic_data,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+docs/EVIDENCE.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+docs/RELEASE_CHECKLIST.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+docs/THREAT_MODEL.md,new_documentation,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+pyproject.toml,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+release/checksums.sha256,generated_release_metadata,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+release/manifest.json,generated_release_metadata,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+release/results.json,generated_release_metadata,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+release/run_receipt.json,generated_release_metadata,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+rights.csv,rights_register,created_for_release_candidate,CC-BY-4.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+src/evez/__init__.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+src/evez/__main__.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+src/evez/benchmark.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+src/evez/core.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+tests/test_replay.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+tests/test_verify.py,new_code,created_for_release_candidate,Apache-2.0,verify_holder,pending_final_signoff,,,No third-party input used; verify contributor authority before publishing.
+EVEZ-Mirror.srt,excluded_historical_context,prior_EVEZ_documentation,undetermined,not_verified,excluded,,,Not included in ZIP; no claim to rights or original bytes.
+EVEZ_documentary_receipt.json,excluded_historical_context,prior_EVEZ_documentation,undetermined,not_verified,excluded,,,Not included in ZIP; no claim to rights or original bytes.
+EVEZ_documentary.srt,excluded_historical_context,prior_EVEZ_documentation,undetermined,not_verified,excluded,,,Not included in ZIP; no claim to rights or original bytes.
