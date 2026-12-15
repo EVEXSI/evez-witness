@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-15",
+  "commands": [
+    "PYTHONPATH=src python -m unittest discover -s tests -v",
+    "PYTHONPATH=src python -m evez replay",
+    "PYTHONPATH=src python -m evez check-release"
+  ],
+  "dataset_replay": "PASS",
+  "environment": {
+    "architecture": "x86_64",
+    "implementation": "CPython",
+    "platform": "Linux",
+    "python": "3.13.5"
+  },
+  "external_ci_run": false,
+  "fixtures": 80,
+  "generator_seed": 42,
+  "independent_replication": false,
+  "local_unit_tests_failed": 0,
+  "local_unit_tests_passed": 15,
+  "manifest_sha256_check": "PASS (computed after generating this receipt)",
+  "public_repository_uploaded": false,
+  "release": "v0.1.0-rc1",
+  "results_file": "release/results.json",
+  "schema_version": 1
+}

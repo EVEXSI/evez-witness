@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evez-foundry"
+version = "0.1.0"
+description = "EVEZ Witness Court: declared-ancestry synthetic evidence verification benchmark"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+readme = "README.md"
+authors = [{name = "EVEZ Research & Engineering"}]
+keywords = ["provenance", "evidence", "verification", "synthetic-benchmark"]
+classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only"]
+
+[project.scripts]
+evez = "evez.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

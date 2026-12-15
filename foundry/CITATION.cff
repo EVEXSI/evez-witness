@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these synthetic research tools, cite this release and its limitations."
+title: "EVEZ Foundry: Witness Court Synthetic Concordance Benchmark"
+type: software
+version: "0.1.0"
+date-released: 2026-12-15
+authors:
+  - name: "EVEZ Research & Engineering contributors"
+abstract: "An offline reproducible declared-source concordance verifier and public synthetic adversarial fixture; not a truth oracle."
+license: Apache-2.0

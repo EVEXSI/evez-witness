@@ -1,0 +1,12 @@
+# Local build products and secrets; never commit credentials.
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+.env.*
+dist/
+build/
+*.pem
+*.key
